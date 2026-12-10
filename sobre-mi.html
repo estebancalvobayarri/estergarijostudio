@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sobre mí · Ester Garijo Fotografía</title>
+<meta name="description" content="Soy Ester, fotógrafa de familias y madre de seis hijos.">
+<meta property="og:title" content="Sobre mí · Ester Garijo Fotografía">
+<meta property="og:description" content="Soy Ester, fotógrafa de familias y madre de seis hijos.">
+<meta property="og:image" content="assets/img/fotos/portada-familia.jpg">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="assets/img/logo/sym_k.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/overpass-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<header class="cabecera">
+  <div class="contenedor">
+    <a class="marca" href="index.html" aria-label="Ester Garijo · inicio"><img src="assets/img/logo/wm_k.png" alt="Ester Garijo" width="1232" height="183"></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="sesiones/index.html">Sesiones</a>
+      <a href="sobre-mi.html" aria-current="page">Sobre mí</a>
+      <a href="contacto.html">Contacto</a>
+      <a class="boton" href="https://wa.me/40775324534?text=Hola%20Ester%2C%20quer%C3%ADa%20preguntarte%20por%20una%20sesi%C3%B3n." target="_blank" rel="noopener">WhatsApp</a>
+    </nav>
+  </div>
+</header>
+<main class="sobre-mi">
+  <div class="foto"><img src="assets/img/fotos/ester.jpg" alt="Retrato de Ester Garijo"></div>
+  <div class="texto">
+    <p class="etiqueta">Sobre mí</p>
+    <h1 style="margin-top:12px">Soy Ester, fotógrafa de familias y madre de seis hijos.</h1>
+    <p>Estoy especializada en fotografía de familia. Desde el embarazo hasta la infancia, mi mundo son los niños.</p>
+    <p>También soy madre: tengo seis hijos que me sorprenden cada día. Eso es lo que busco en la fotografía infantil: frescura, diversión y naturalidad. Huimos de la pose y los atraemos con el juego.</p>
+    <p>Busco escenarios sencillos, creo el ambiente con la luz y pongo el foco en la persona que tengo delante de la cámara, no en el decorado. Hago sesiones de embarazo, newborn, smash cake y Navidad, y acompaño a las familias en sus momentos importantes, como un bautizo o la primera comunión.</p>
+
+    <div class="rasgos">
+      <div><span class="letra">a</span><p class="rasgo">Natural</p><p>Fotos sin artificio, donde se reconocen las expresiones más sinceras de los niños.</p></div>
+      <div><span class="letra">b</span><p class="rasgo">Sencilla</p><p>Escenarios simples y luz cuidada. Lo importante es la persona, no el decorado.</p></div>
+      <div><span class="letra">c</span><p class="rasgo">Directa</p><p>Frases cortas, información clara y sin florituras.</p></div>
+      <div><span class="letra">d</span><p class="rasgo">Cercana</p><p>Creamos recuerdos juntos que acompañan al niño mientras crece.</p></div>
+    </div>
+
+    <div class="promesa">
+      <p class="etiqueta">Promesa</p>
+      <p>«Lo importante no es el decorado, sino la persona que tengo delante de mi cámara.»</p>
+    </div>
+    <p style="margin-top:36px"><a class="boton" href="https://wa.me/40775324534?text=Hola%20Ester%2C%20quer%C3%ADa%20preguntarte%20por%20una%20sesi%C3%B3n." target="_blank" rel="noopener">Escríbeme por WhatsApp</a></p>
+  </div>
+</main>
+<footer class="pie">
+  <div class="contenedor">
+    <div>
+      <p class="etiqueta">EG Studio · Ester Garijo Fotografía</p>
+      <p class="pequeno op" style="margin-top:6px">Fotografía natural de familia.</p>
+    </div>
+    <div class="datos pequeno">
+      <a href="https://wa.me/40775324534?text=Hola%20Ester%2C%20quer%C3%ADa%20preguntarte%20por%20una%20sesi%C3%B3n." target="_blank" rel="noopener"><span class="etiqueta">WhatsApp</span>0775 324 534</a>
+      <a href="https://www.instagram.com/estergarijo.photography/" target="_blank" rel="noopener"><span class="etiqueta">Instagram</span>@estergarijo.photography</a>
+      <a href="mailto:estergarijo.estudio@gmail.com"><span class="etiqueta">Email</span>estergarijo.estudio@gmail.com</a>
+    </div>
+    <img class="simbolo" src="assets/img/logo/sym_k.svg" alt="" width="116" height="184">
+  </div>
+</footer>
+<script>
+  // Línea bajo la cabecera al desplazarse
+  const c=document.querySelector('.cabecera');
+  const f=()=>c.classList.toggle('con-borde',scrollY>8);f();addEventListener('scroll',f,{passive:true});
+</script>
+</body>
+</html>
